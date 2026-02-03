@@ -1,6 +1,8 @@
 #include<bits/stdc++.h>
 using namespace std;
 
+//edit : dont know what to change
+
 void leader(vector<int> nums){
 
     int n = nums.size();
@@ -19,4 +21,5 @@ void leader(vector<int> nums){
 int main(){
     vector<int> nums = {16,17,4,3,5,2};
     leader(nums);
+
 }
